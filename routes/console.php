@@ -1,0 +1,1 @@
+<?php use Illuminate\Support\Facades\Schedule;Schedule::command('jobs:expire')->daily()->withoutOverlapping()->onOneServer();Schedule::command('companies:weekly-summary')->weeklyOn(1,'08:00')->withoutOverlapping()->onOneServer();

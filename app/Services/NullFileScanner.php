@@ -1,0 +1,1 @@
+<?php namespace App\Services;class NullFileScanner implements FileScannerInterface{public function clean(string $path):bool{return is_file($path);}}

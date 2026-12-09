@@ -1,0 +1,1 @@
+<?php namespace App\Services;interface FileScannerInterface{public function clean(string $path):bool;}

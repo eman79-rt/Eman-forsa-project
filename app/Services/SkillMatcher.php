@@ -1,0 +1,1 @@
+<?php namespace App\Services;class SkillMatcher{public function percentage(array $candidate,array $required):int{if(!$required)return 100;$have=array_map('strtolower',$candidate);$need=array_unique(array_map('strtolower',$required));return (int)round(count(array_intersect($have,$need))/count($need)*100);}}
